@@ -1,0 +1,6 @@
+# Test SSH server configuration
+PermitRootLogin yes
+PasswordAuthentication yes
+PubkeyAuthentication yes
+PermitEmptyPasswords no
+MaxAuthTries 6
