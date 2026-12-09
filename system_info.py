@@ -1,9 +1,5 @@
 import platform
-
-
 import getpass
-
-
 import socket
 
 def collect_system_info():
@@ -16,6 +12,7 @@ def collect_system_info():
         "python_version": platform.python_version()
     }
     return info
+
 
 def display_system_info(info):
     print("=== Linux Security Audit Toolkit ===")
